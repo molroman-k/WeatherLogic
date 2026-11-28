@@ -83,5 +83,14 @@ GPIO 25, 33 — доступны для расширения (например, 
 
 Статус проекта
 Контроллер успешно работает на живом объекте (управление отоплением в родительском доме). Ведётся доработка настроек PID и логики управления клапаном. Есть планы по доработке проекта.
+Ниже примеры компоновки контроллера с использованием стоек и площадок - по сути макет, в перспективе изготовление готовых площадок на 3d принтере.
+
+<img width="1440" height="1920" alt="840ba6de-11c7-41e8-bb7f-167de06233af" src="https://github.com/user-attachments/assets/12a3d472-f74b-49f6-bb78-32bbaa523875" />
+<img width="1920" height="1440" alt="156d32b7-9f9b-4568-b9eb-acc2f495d940" src="https://github.com/user-attachments/assets/ef44eddf-e4e6-45be-921b-5a5562bdfaf9" />
+<img width="1920" height="1440" alt="6ab3f8e1-ae23-40db-a47f-b05bf26b6c25" src="https://github.com/user-attachments/assets/7bf6bbca-f186-4204-a908-2ef17691654d" />
+<img width="1920" height="1440" alt="e7f63188-3de5-40d8-9e40-b252ba191d64" src="https://github.com/user-attachments/assets/d9f654d4-5931-4e11-99b5-d3d67b778483" />
+<img width="1920" height="1440" alt="ddc3876f-a293-4ca7-8d53-4f659e6d17d6" src="https://github.com/user-attachments/assets/b3b53d48-5fbd-4b40-87f1-d7f0828d7011" />
+<img width="1920" height="1440" alt="0858775a-e49b-4833-ab2f-d0eff90fe647" src="https://github.com/user-attachments/assets/9bb76f72-0039-415c-a678-2cf2940a5b44" />
+
 ## Лицензия
 Этот проект распространяется под лицензией MIT. Подробности см. в файле [LICENSE](LICENSE).
